@@ -83,6 +83,4 @@ project — that one builds a protocol from the sender's side; this one reads
 whatever protocol is already on the wire from the outside. Together they
 cover both directions of the same networking fundamentals.
 
-## License
 
-MIT (or your choice).
